@@ -26,6 +26,13 @@
   GitHub: <a href="https://github.com/phongilm20">github.com/phongilm20</a>
 </p>
 
+---<h3 align="center">Interest</h3>
+
+<p align="center">
+  Robotics
+  Artificial Intelligence / Machine Learning 
+</p>
+
 ---
 
 <p align="center">
