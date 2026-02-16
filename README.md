@@ -19,19 +19,25 @@
 
 ---
 
-<h3 align="center">Contact</h3>
+<h3>Contact</h3>
 
-<p align="center">
+
   Email: phongilm20@gmail.com<br>
+  
   GitHub: <a href="https://github.com/phongilm20">github.com/phongilm20</a>
-</p>
+  
+  linkedin : <a href="https://www.linkedin.com/in/levinguyen49/">www.linkedin.com/in/levinguyen49</a>
 
----<h3 align="center">Interest</h3>
 
-<p align="center">
-  Robotics
+---
+
+<h3>Interest</h3>
+
+
+  Robotics 
+  
   Artificial Intelligence / Machine Learning 
-</p>
+
 
 ---
 
